@@ -1,0 +1,7 @@
+*.yml
+*.yaml
+*.png
+*.jpg
+*.jpeg
+*.webp
+/TrainingImage/
